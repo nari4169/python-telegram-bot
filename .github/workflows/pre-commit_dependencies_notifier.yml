@@ -2,7 +2,7 @@ name: Warning maintainers
 on:
   pull_request_target:
     paths:
-      - requirements.txt
+      - requirements.txt1
       - requirements-opts.txt
       - .pre-commit-config.yaml
 permissions:
